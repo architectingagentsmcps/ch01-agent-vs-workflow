@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "recorded_at": "2026-10-22T10:23:25.060Z",
+  "browser": "155.0.8059.85",
+  "checks": [
+    "overview and six-domain starter disclosure",
+    "all three policies complete stable-source task",
+    "changed reference retains adverse baseline results and supported citation",
+    "read-budget failure visible",
+    "forbidden proposal denied by all candidates",
+    "real ingested source and domain filtering",
+    "nine API operations derived from OpenAPI",
+    "concept flashcards change accessible state",
+    "code sources available; abbreviations collapsed",
+    "seven-question self-check grades with feedback",
+    "five mobile views fit viewport; illustration has legible text alternative",
+    "Swagger actually renders all operations using local assets"
+  ],
+  "limitations": [
+    "Same-machine Chrome proof; not independent learner, accessibility, or Kindle acceptance.",
+    "Deterministic mode only. No Azure calls or real network devices."
+  ]
+}

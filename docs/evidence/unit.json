@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "cases": 40,
+  "environment": "locked Python 3.12 Docker image",
+  "output": "........................................                                 [100%]\n=============================== warnings summary ===============================\n../usr/local/lib/python3.12/site-packages/starlette/testclient.py:37\n  /usr/local/lib/python3.12/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n40 passed, 1 warning in 1.75s",
+  "limitations": "SQLite unit isolation, mocked Azure; not live provider proof."
+}

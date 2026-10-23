@@ -1,0 +1,44 @@
+[
+  {
+    "Service": "api",
+    "State": "running",
+    "Health": "healthy",
+    "Image": "ccna-ch01-python:0.1.0",
+    "ExitCode": 0
+  },
+  {
+    "Service": "course-mcp",
+    "State": "running",
+    "Health": "healthy",
+    "Image": "ccna-ch01-python:0.1.0",
+    "ExitCode": 0
+  },
+  {
+    "Service": "postgres",
+    "State": "running",
+    "Health": "healthy",
+    "Image": "postgres:16.10-alpine",
+    "ExitCode": 0
+  },
+  {
+    "Service": "seed",
+    "State": "exited",
+    "Health": "",
+    "Image": "ccna-ch01-python:0.1.0",
+    "ExitCode": 0
+  },
+  {
+    "Service": "study-agent",
+    "State": "running",
+    "Health": "healthy",
+    "Image": "ccna-ch01-python:0.1.0",
+    "ExitCode": 0
+  },
+  {
+    "Service": "ui",
+    "State": "running",
+    "Health": "",
+    "Image": "ccna-ch01-pilot-ui",
+    "ExitCode": 0
+  }
+]
