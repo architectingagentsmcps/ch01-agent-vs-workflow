@@ -22,6 +22,14 @@ python3 -m pilot.cli --max-reads 1
 python3 -m pilot.cli --scenario forbidden-operation
 ```
 
+**Read the report, not just the exit code.** Exit code zero means the comparison
+report was produced; it does **not** mean every candidate succeeded. The CLI
+prints this reminder to stderr and keeps stdout as machine-readable JSON.
+Inspect each result's `status`, `reason_code`, `goal_met` and `trace`.
+With `--max-reads 1`, lookup completes while the other two candidates fail at
+their read boundary, even though the CLI exits zero. With `forbidden-operation`,
+denial is the expected safe outcome, not a completed answer.
+
 | Scenario | Lookup | Fixed workflow | Observation-driven |
 |---|---|---|---|
 | Stable source | Completes | Completes | Completes |
